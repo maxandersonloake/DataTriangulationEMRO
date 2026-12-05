@@ -1,11 +1,23 @@
-PAK IDSR data pipeline run -- 2026-12-04 05:50:25 UTC
+PAK IDSR data pipeline run -- 2026-12-05 14:08:12 UTC
 Mode: province-level + district-level
 
-New weeks processed: 0
+New weeks processed: 1
 Changed weeks reprocessed: 0
 
-=== WARNINGS (1) -- review recommended ===
+=== ERRORS (1) -- bulletin(s) could not be processed ===
+[2026-12-05 14:08:12] Week 44, 2026 — https://www.nih.org.pk/wp-content/uploads/2026/12/Weekly Report-44-2026.pdf: [ERROR] No district compliance tables found in this bulletin
+
+=== WARNINGS (10) -- review recommended ===
 (fuzzy name matches, unresolved diseases/regions, header/row parsing notes, etc.)
 
-[MESSAGE] No new or changed bulletins — dataset is already up to date.
+[MESSAGE] 1 new week(s) and 0 changed week(s) to (re-)extract.
+[MESSAGE] Fuzzy matched "Meningi�s" -> "meningi s" (canonical: "Meningitis", distance: 1)
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[WARNING] District case table "Table 3: District wise distribution of most frequently reported suspected cases during Week 44, Balochistan.                                                           Commented [DN4]: The one case of rabies mentioned": unmatched column header(s): above in the box , may be mentioned in national highlights? -- skipped.
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "Ma�ari" -> "ma ari" (canonical: "Matiari", distance: 1)
+[MESSAGE] Fuzzy matched "Thata" -> "thatta" (canonical: "Thatta", distance: 1)
+[MESSAGE] Fuzzy matched "Abbotabad" -> "abbottabad" (canonical: "Abbottabad", distance: 1)
+[MESSAGE] Fuzzy matched "Batagram" -> "battagram" (canonical: "Battagram", distance: 1)
 
