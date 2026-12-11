@@ -1,11 +1,26 @@
-PAK IDSR data pipeline run -- 2026-12-10 20:43:08 UTC
+PAK IDSR data pipeline run -- 2026-12-11 21:50:39 UTC
 Mode: province-level + district-level
 
-New weeks processed: 0
+New weeks processed: 2
 Changed weeks reprocessed: 0
 
-=== WARNINGS (1) -- review recommended ===
+=== WARNINGS (16) -- review recommended ===
 (fuzzy name matches, unresolved diseases/regions, header/row parsing notes, etc.)
 
-[MESSAGE] No new or changed bulletins — dataset is already up to date.
+[MESSAGE] 2 new week(s) and 0 changed week(s) to (re-)extract.
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "Mump s" -> "mumps" (canonical: "Mumps", distance: 1)
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[WARNING] District table "Table 3: District wise distribution of most frequently reported suspected cases during Week 46, Balochistan.": 3 district name(s) unmatched, kept as-is: Bashore; DBS; Tump
+[WARNING] District compliance table "Table 6: Compliance of IDSR reporting districts Week 46, Pakistan.": 3 district(s) with no resolvable region, kept with Region = NA: Dera Bugti South; Bashore; Tump
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "Mump s" -> "mumps" (canonical: "Mumps", distance: 1)
+[WARNING] Blank cell (no value at all -- not "0", not "NR") for "Tump": B. Diarrhea -- recorded as Missing rather than guessed.
+[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
+[MESSAGE] Fuzzy matched "Lasbela" -> "lasbella" (canonical: "Lasbella", distance: 1)
+[WARNING] District table "Table 3: District-wise distribution of most frequently reported suspected cases during Week 45, Balochistan": 3 district name(s) unmatched, kept as-is: Barshore; DBS; Tump
+[MESSAGE] Fuzzy matched "Lasbela" -> "lasbella" (canonical: "Lasbella", distance: 1)
+[WARNING] District compliance table "Table 6: Compliance of IDSR reporting districts Week 45, Pakistan.": 3 district(s) with no resolvable region, kept with Region = NA: Dera Bugti South; Barshore; Tump
 
