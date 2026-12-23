@@ -1,19 +1,11 @@
-PAK IDSR data pipeline run -- 2026-12-22 12:31:22 UTC
+PAK IDSR data pipeline run -- 2026-12-23 12:05:32 UTC
 Mode: province-level + district-level
 
-New weeks processed: 1
+New weeks processed: 0
 Changed weeks reprocessed: 0
 
-=== WARNINGS (9) -- review recommended ===
+=== WARNINGS (1) -- review recommended ===
 (fuzzy name matches, unresolved diseases/regions, header/row parsing notes, etc.)
 
-[MESSAGE] 1 new week(s) and 0 changed week(s) to (re-)extract.
-[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
-[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
-[MESSAGE] Fuzzy matched "Mump s" -> "mumps" (canonical: "Mumps", distance: 1)
-[MESSAGE] Fuzzy matched "AD (Non- Cholera)" -> "ad (non-cholera)" (canonical: "AD (Non-Cholera)", distance: 1)
-[MESSAGE] Fuzzy matched "Measl es" -> "measles" (canonical: "Measles", distance: 1)
-[WARNING] Blank cell (no value at all -- not "0", not "NR") for "Mansehra": Dengue -- recorded as Missing rather than guessed.
-[WARNING] District table "Table 3: District-wise distribution of most frequently reported suspected cases during Week 48, Balochistan.": 3 district name(s) unmatched, kept as-is: Bashore; DBS; Tump
-[WARNING] District compliance table "Table 6: Compliance of IDSR reporting districts Week 48, Pakistan.": 3 district(s) with no resolvable region, kept with Region = NA: Dera Bugti South; Bashore; Tump
+[MESSAGE] No new or changed bulletins — dataset is already up to date.
 
