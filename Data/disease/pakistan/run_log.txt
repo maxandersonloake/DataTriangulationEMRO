@@ -1,4 +1,4 @@
-PAK IDSR data pipeline run -- 2026-12-29 13:24:52 UTC
+PAK IDSR data pipeline run -- 2026-12-30 12:40:08 UTC
 Mode: province-level + district-level
 
 New weeks processed: 0
